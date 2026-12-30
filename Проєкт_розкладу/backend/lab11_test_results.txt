@@ -1,0 +1,7 @@
+Lab 11 test run
+Command: python test_lab11.py
+Unit tests: 10 passed
+SQLite integration tests: 3 passed
+Total: 13 passed, 0 failed
+Runtime: 0.032 s
+HTTP/API functional cases: not executed in this environment (Flask package unavailable)
